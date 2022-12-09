@@ -52,8 +52,26 @@ https://knowledge.autodesk.com/support/autocad/learn-explore/caas/CloudHelp/clou
 https://knowledge.autodesk.com/support/civil-3d/learn-explore/caas/CloudHelp/cloudhelp/2017/ENU/Civil3D-UserGuide/files/GUID-15A7935D-6753-41CB-934B-515634ADF5C1-htm.html
 https://bestcadtips.com/drawing-an-s-curved-road-in-autocad/
 
-Bezier Curves
-Photography Objects
-Sinusidal Waves
+## Bezier Curves
+https://en.wikipedia.org/wiki/B%C3%A9zier_curve
+https://pomax.github.io/bezierinfo/
+https://javascript.info/bezier-curve
+http://www.e-cartouche.ch/content_reg/cartouche/graphics/en/html/Curves_learningObject2.html
+https://www.youtube.com/watch?v=aVwxzDHniEw
+
+## Photography Objects
+https://www.amazon.com/Photographic-Objects-Thomas-Hadjidjanos-English/dp/3868283781
+https://www.kehrerverlag.com/en/markus-kramer-photographic-objects-thomas-ruff-wade-guyton-seth-price-kelley-walker-spiros-hadjidjanos-978-3-86828-378-5
+https://www.lehmanns.de/shop/kunst-musik-theater/25475328-9783868283785-photographic-objects
+https://thephotographersgallery.org.uk/whats-on/photographic-object
+https://www.ifolor.ch/en/inspire/object-photography-instruction-perfect-motif
+
+## Sinusoidal Waves
+https://en.wikipedia.org/wiki/Sine_wave
+https://en.wikipedia.org/wiki/Sinusoidal_plane_wave
+https://www.electronicshub.org/sinusoidal-waveform/
+https://www.electronics-tutorials.ws/accircuits/sinusoidal-waveform.html
+https://www.youtube.com/watch?v=BXi4_bK7zTQ
+
 Additive Synthese
 Bezier Curves in Art
