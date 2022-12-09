@@ -32,12 +32,58 @@ https://www.folkwang-uni.de/en/home/gestaltung/photography/
 https://festival.photoszene.de/
 https://digital-photography-school.com/
 
-Numeric Data
-Mathematical Functions
-Humans does love Graphic Data
-Computers does the best with Numeric Data
-Overtones
-Graphical Music Scores
-Wave-Form
-Iannix
+## Numeric Data
+https://www.formpl.us/blog/numerical-data
+https://www.voxco.com/blog/numerical-data-types-and-characteristics/
+https://study.com/learn/lesson/numerical-data-overview-examples.html
+https://www.ibm.com/docs/SSGU8G_12.1.0/com.ibm.esqlc.doc/ids_esqlc_0162.htm
+https://developers.google.com/machine-learning/data-prep/transform/transform-numeric
+
+## Mathematical Functions
+https://en.wikipedia.org/wiki/Function_(mathematics)
+https://en.wikipedia.org/wiki/List_of_mathematical_functions
+https://www.britannica.com/science/function-mathematics
+https://functions.wolfram.com/
+https://dlmf.nist.gov/
+
+## Humans does love Graphic Data
+https://medium.com/@mslima/why-humans-love-pie-charts-9cd346000bdc
+https://datastorageasean.com/blogs/graphs-more-human-way-visualise-data
+https://piktochart.com/blog/why-people-love-great-visuals-science/
+https://www.t-sciences.com/news/humans-process-visual-data-better
+https://rockcontent.com/blog/14-things-we-love-about-data-visualization/
+
+## Computers does the best with Numeric Data
+https://www.quora.com/How-do-computers-read-data-before-learning-about-number-systems
+https://medium.com/@jonathanmines/its-all-1s-and-0s-how-computers-map-the-physical-world-18a361fae3a5
+https://deeplizard.com/learn/video/YDDqe60omL0
+https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:digital-information/xcae6f4a7ff015e7d:limitations-of-storing-numbers/a/number-limits-overflow-and-roundoff
+https://www.discogs.com/release/4496057-Kraftwerk-Computer-Love
+
+## Overtones
+https://en.wikipedia.org/wiki/Overtone
+http://www.sengpielaudio.com/calculator-harmonics.htm
+https://www.learner.org/series/exploring-the-world-of-music/timbre-the-color-of-music/
+https://www.youtube.com/watch?v=NBpVuemJl5c
+https://www.youtube.com/watch?v=XPbLYD9KFAo
+
+## Graphical Music Scores
+https://en.wikipedia.org/wiki/Graphic_notation_(music)
+https://web.archive.org/web/20081006235756/http://www.nyme.org/graphic.html
+https://web.archive.org/web/20090317084014/http://www.notations21.net/viewscores.html
+http://www.asza.com/r3sc.shtml
+http://highc.org/
+
+## Wave-Form
+https://en.wikipedia.org/wiki/Waveform
+http://www.adventurekid.se/akrt/waveforms/
+http://www.sal.ufl.edu/book/
+http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=4775877
+https://www.techtarget.com/whatis/definition/waveform
+
+## Iannix
  
+
+
+
+
