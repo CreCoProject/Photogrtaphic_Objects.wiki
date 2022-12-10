@@ -37,11 +37,56 @@ https://www.splashlearn.com/math-vocabulary/geometry/line
 https://www.splashlearn.com/math-vocabulary/types-of-lines
 https://www.youtube.com/watch?v=fSLY8pf_J4c
 
-Mathematical Lines
-Lines in Art
-Sinusoidal
-Additive Synthese
-Bezier Curves in Art
-Bezier Curves in CAD
-Surfaces
-Surfaces in Art
+## Mathematical Lines
+https://mathworld.wolfram.com/Line.html
+https://www.kidspot.com.au/parenting/things-to-do/maths-for-kids-mathematical-lines/news-story/a621720a4f13208e3387e34713e83b24
+https://www.britannica.com/science/line-mathematics
+https://www.cuemath.com/geometry/lines/
+https://www.cuemath.com/learn/types-of-lines/
+
+## Lines in Art
+https://artincontext.org/line-in-art/
+https://yourartpath.com/types-of-line-in-art-meaning
+https://thevirtualinstructor.com/line.html
+https://artfilemagazine.com/line-in-art/
+https://www.youtube.com/watch?v=BDePyEFT1gQ
+
+## Sinusoidal
+https://en.wikipedia.org/wiki/Sine_wave
+https://en.wikipedia.org/wiki/Sinusoidal_projection
+https://www.math.net/sinusoidal
+https://www.merriam-webster.com/dictionary/sinusoidal
+https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:trig/x2ec2f6f830c9fb89:amp-mid-period/v/midline-amplitude-period
+
+## Additive Syntheses
+https://en.wikipedia.org/wiki/Additive_synthesis
+https://www.musicradar.com/news/what-is-additive-synthesis
+https://musicproductionnerds.com/additive-synthesis
+https://www.musicianonamission.com/additive-synthesis-subtractive-synthesis/
+https://www.youtube.com/watch?v=wGkdb6YlLgg
+
+## Bezier Curves in Art
+https://robotenique.github.io/posts/bezier-curve-gen/
+https://www.vectornator.io/blog/bezier-curves/
+https://www.geogebra.org/m/uUwwq8zS
+https://blog.prototypr.io/an-ode-to-the-bezier-curve-3eb9eca038ff
+https://plus.maths.org/content/bridges-string-art-and-bezier-curves
+
+## Bezier Curves in CAD
+https://www.bricsys.com/blog/the-bezier-curve-how-car-design-influenced-cad
+https://www.brainkart.com/article/Bezier-curves_5711/
+https://en.wikipedia.org/wiki/B%C3%A9zier_curve
+https://www.researchgate.net/publication/275540914_A_Review_on_Approaches_for_Handling_Bezier_Curves_in_CAD_for_Manufacturing
+https://www.youtube.com/watch?v=QJlmB9uyB7I
+
+## Surfaces
+https://en.wikipedia.org/wiki/Surface
+https://www.collinsdictionary.com/de/worterbuch/englisch/surface
+https://dictionary.cambridge.org/de/worterbuch/englisch/surface
+https://www.merriam-webster.com/dictionary/surface
+https://www.youtube.com/watch?v=xcb8OBZQPN8
+
+## Surfaces in Art
+
+
+
