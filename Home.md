@@ -5,3 +5,5 @@ Welcome to the Photogrtaphic_Objects wiki!
 [[Photographic Objects Bezier V1 ]]
 
 [[Photographic Objects Bezier V2 ]]
+
+[[Photographic Objects Sinusoidal Canvas .pde ]]
