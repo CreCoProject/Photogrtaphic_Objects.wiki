@@ -48,10 +48,37 @@ https://dittomusic.com/en/blog/how-to-detect-resonances-when-mixing-music/
 https://www.physicsclassroom.com/Class/sound/U11l5a.cfm
 
 ## Sinus Functions
+https://mathworld.wolfram.com/Sine.html
+https://en.wikipedia.org/wiki/Sine_and_cosine
+https://www.ncbi.nlm.nih.gov/books/NBK532926/
+https://en.wikipedia.org/wiki/Trigonometric_functions
+https://www.mathsisfun.com/sine-cosine-tangent.html
+
+## Python
+https://www.python.org/
+https://www.python.org/doc/essays/blurb/
+https://en.wikipedia.org/wiki/Python_(programming_language)
+https://opensource.com/resources/python
+https://www.youtube.com/watch?v=Y8Tko2YC5hA
+
+## Python Scientific Stack
+https://developer.fedoraproject.org/tech/languages/python/scipy.html
+https://subscription.packtpub.com/book/big-data-and-business-intelligence/9781784393670/1/ch01lvl1sec7/the-scientific-python-stack
+https://tristansalles.github.io/EnviReef/3-scientific/pythonstack.html
+https://github.com/LinkedInLearning/python-scientific-stack-3006561
+https://scipy.org/
+
+## Matplotlib
+https://matplotlib.org/
+https://www.w3schools.com/python/matplotlib_pyplot.asp
+https://de.wikipedia.org/wiki/Matplotlib
+https://www.python-graph-gallery.com/matplotlib/
+https://pypi.org/project/matplotlib/
+
+## Photographic Objects  
+https://www.amazon.com/Photographic-Objects-Thomas-Hadjidjanos-English/dp/3868283781
+https://www.kehrerverlag.com/en/markus-kramer-photographic-objects-thomas-ruff-wade-guyton-seth-price-kelley-walker-spiros-hadjidjanos-978-3-86828-378-5
 
 
-CoSinus Functions
-Python
-Python Scientific Stack
-Matplotlib
-Photographic Objects  
+
+
