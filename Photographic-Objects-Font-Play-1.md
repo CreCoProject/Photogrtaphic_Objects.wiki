@@ -53,7 +53,33 @@ https://www.youtube.com/watch?v=ucUv1_SF4tg
 https://www.youtube.com/watch?v=axy8ERDptMw
 
 ## Fonts in Design
-Fonts in Art
-Design of Fonts
-How to express Ideas by Design
-Ideas in Art
+https://justcreative.com/professional-fonts-graphic-design/
+https://fonts.adobe.com/collections/indesign-20
+https://www.indesignskills.com/inspiration/best-fonts-graphic-designers/
+https://uxplanet.org/7-things-to-remember-when-selecting-fonts-for-your-design-ec1e592266c5
+https://www.flux-academy.com/blog/the-ultimate-guide-to-choosing-fonts
+
+## Fonts in Art
+https://fontsinuse.com/tags/1245/art-galleries
+https://www.fontspace.com/category/artistic
+https://www.etsy.com/de/market/font_art
+https://www.pinterest.de/pin/typography-typography-agns-typeface-typography-design-inspiration-preview-work--604186106235300112/
+
+## Design of Fonts
+https://www.fontspace.com/category/design
+https://www.fontfabric.com/
+https://www.creativebloq.com/typography/design-your-own-typeface-8133919
+https://www.elegantthemes.com/blog/tips-tricks/create-your-own-font
+https://www.youtube.com/watch?v=tYKsALqR-pk
+
+## How to express Ideas by Design
+https://medium.com/graphic-language/expressive-ideas-530e507d5866
+https://fashioninsiders.co/toolkit/how-to/how-to-best-communicate-design-ideas/
+https://www.linkedin.com/pulse/how-talk-designers-design-tips-non-designers-bartek-bialek?trk=public_profile_article_view
+https://moss51.com/graphic-design-visual-arts/
+https://open.mit.edu/c/themove/zy/design-for-expression
+
+## Ideas in Art
+
+
+
