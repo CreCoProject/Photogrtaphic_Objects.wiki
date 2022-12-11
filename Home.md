@@ -7,3 +7,5 @@ Welcome to the Photogrtaphic_Objects wiki!
 [[Photographic Objects Bezier V2 ]]
 
 [[Photographic Objects Sinusoidal Canvas .pde ]]
+
+[[Photographic Objects Font Play 1 ]]
