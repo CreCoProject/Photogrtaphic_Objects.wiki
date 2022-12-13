@@ -103,9 +103,25 @@ https://blogs.ams.org/blogonmathblogs/2013/07/18/218/
 https://celloexpressions.com/geometry/bezier-curves-splines/
 https://www.youtube.com/watch?v=OF0PDXQZU1M
 
-Bezier in Processing
-HSB Farb-Modell
-2D Grid Plotting
+## Bezier in Processing
+https://processing.org/reference/bezier_.html
+https://processing.org/examples/bezier.html
+https://processing.org/reference/bezierVertex_.html
+https://processing.org/reference/bezierPoint_.html
+https://processing.org/reference/bezierDetail_.html
+https://processing.org/reference/bezierTangent_.html
+
+## HSB Color-Modell
+http://product.corel.com/help/Designer/540224261/Main/EN/Doc/wwhelp/wwhimpl/common/html/wwhelp.htm?context=Corel_DESIGNER_Help&file=Corel-DESIGNER-Understanding-color-models.html
+https://www.labcognition.com/onlinehelp/en/hsb___hsv_color_model.htm
+https://www.learnui.design/blog/the-hsb-color-system-practicioners-primer.html
+https://www.pcmag.com/encyclopedia/term/hsb
+https://en.wikipedia.org/wiki/HSL_and_HSV
+
+## 2D Grid Plotting
+https://www.supplychaindataanalytics.com/visualizing-2d-grids-and-arrays-using-matplotlib-in-python/
+
+
 Matplotlib
 Text in Art
 Text in Design
