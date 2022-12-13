@@ -76,7 +76,11 @@ https://www.britannica.com/science/sound-physics/Overtones
 https://www.youtube.com/watch?v=NBpVuemJl5c
 
 ## Canvas
-
+https://www.icanvas.com/canvas-art-prints/subject/education
+https://www.wingedcanvas.com/art-nerd-teaching-method
+https://theartofeducation.edu/flex/lesson-plans/textured-canvas-painting/
+https://www.newyorkfamily.com/blank-canvas-of-childs-mind-arts-education/
+https://www.youtube.com/watch?v=aGpHCMiXnDU
 
 Bezier Curves
 Bezier Curves in CAD
