@@ -9,3 +9,5 @@ Welcome to the Photogrtaphic_Objects wiki!
 [[Photographic Objects Sinusoidal Canvas .pde ]]
 
 [[Photographic Objects Font Play 1 ]]
+
+[[ Photographic Objects Sinusoidal Application 2 ]]
