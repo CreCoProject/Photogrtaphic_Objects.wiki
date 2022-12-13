@@ -47,11 +47,37 @@ you will give it to Public Domain and submit it to Devianart.com
 and the Code here to Github.com
 
 
-Photographic Objects
-Processing
-Sinusoidal Functions
-Overtones
-Canvas
+## Photographic Objects
+https://www.amazon.com/Photographic-Objects-Thomas-Hadjidjanos-English/dp/3868283781
+https://www.kehrerverlag.com/en/markus-kramer-photographic-objects-thomas-ruff-wade-guyton-seth-price-kelley-walker-spiros-hadjidjanos-978-3-86828-378-5
+https://www.lehmanns.de/shop/kunst-musik-theater/25475328-9783868283785-photographic-objects
+https://thephotographersgallery.org.uk/whats-on/photographic-object
+https://www.ifolor.ch/en/inspire/object-photography-instruction-perfect-motif
+
+## Processing
+https://processing.org/
+https://en.wikipedia.org/wiki/Processing
+https://www.toptal.com/game/ultimate-guide-to-processing-the-fundamentals
+https://stackoverflow.com/questions/2918289/what-is-the-processing-programming-language-used-for
+https://www.quora.com/What-can-I-do-with-Processing-Programming-language
+
+## Sinusoidal Functions
+https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:trig/x2ec2f6f830c9fb89:graphing-sinusoid/e/graphs_of_sine_and_cosine
+https://yoshiwarabooks.org/trig/The-General-Sinusoidal-Function.html
+https://en.wikipedia.org/wiki/Sine_wave
+https://en.wikipedia.org/wiki/Sine_and_cosine
+https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:trig/x2ec2f6f830c9fb89:amp-mid-period/v/midline-amplitude-period
+
+## Overtones
+https://en.wikipedia.org/wiki/Overtone
+https://www.musicianwave.com/overtones-in-music/
+https://www.britannica.com/science/overtone
+https://www.britannica.com/science/sound-physics/Overtones
+https://www.youtube.com/watch?v=NBpVuemJl5c
+
+## Canvas
+
+
 Bezier Curves
 Bezier Curves in CAD
 Bezier in Art
