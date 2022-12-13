@@ -174,6 +174,9 @@ https://www.re-thinkingthefuture.com/architectural-styles/a7899-the-elements-of-
 https://www.patrikschumacher.com/Texts/Design%20Parameters%20to%20Parametric%20Design.html
 https://robazzo.com/journal/what-is-parametric-design
 
-## Parametric Functions in Art 
-there was on thing missed. The Curves are pure Black Lines. So I
-add Colored Areas under the Bezier Curves
+## Parametric Functions in Art
+http://www.sineofthetimes.org/the-art-of-parametric-equations-2/
+https://www.pinterest.de/fredsolidstate/parametric/
+https://nerdywithchildren.com/making-art-with-parametric-equations/
+http://thenormalgenius.blogspot.com/2012/08/parametric-equations-math-art.html
+https://www.youtube.com/watch?v=Ior4mYmWDGo
