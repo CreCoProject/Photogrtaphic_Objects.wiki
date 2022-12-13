@@ -120,14 +120,46 @@ https://en.wikipedia.org/wiki/HSL_and_HSV
 
 ## 2D Grid Plotting
 https://www.supplychaindataanalytics.com/visualizing-2d-grids-and-arrays-using-matplotlib-in-python/
+https://stackoverflow.com/questions/7229971/2d-grid-data-visualization-in-python
+https://de.mathworks.com/matlabcentral/answers/93339-how-can-i-generate-a-2d-grid-plot-my-data
+https://de.mathworks.com/help/matlab/ref/meshgrid.html
+https://doc.comsol.com/5.5/doc/com.comsol.help.comsol/comsol_ref_results.28.038.html
 
+## Matplotlib
+https://matplotlib.org/
+https://en.wikipedia.org/wiki/Matplotlib
+https://pypi.org/project/matplotlib/
+https://www.aosabook.org/en/matplotlib.html
+https://stackoverflow.com/questions/tagged/matplotlib
 
-Matplotlib
-Text in Art
-Text in Design
-Text in Blender
-Blender
-Parameters
+## Text in Art
+https://fsymbols.com/text-art/
+https://mymodernmet.com/text-art-masters/
+https://textinart.wordpress.com/
+https://www.typeroom.eu/from-picasso-to-ed-ruscha-the-use-of-text-in-visual-art-explained
+https://www.textartgenerator.net/
+
+## Text in Blender
+https://docs.blender.org/manual/en/latest/modeling/texts/index.html
+https://docs.blender.org/manual/en/latest/modeling/texts/introduction.html
+https://www.youtube.com/watch?v=supbk_5MamY
+https://www.youtube.com/watch?v=cLkS9vS70Js
+https://www.youtube.com/watch?v=fnLV3878HN4
+
+## Blender
+https://www.blender.org/
+https://en.wikipedia.org/wiki/Blender_(software)
+https://uk.pcmag.com/graphic-design/143265/blender
+https://all3dp.com/2/blender-simply-explained/
+https://www.youtube.com/watch?v=4J7X1_x5hkY
+
+## Parameters
+https://en.wikipedia.org/wiki/Parameter
+https://www.statisticshowto.com/what-is-a-parameter-statisticshowto/
+https://www.dopinger.com/blog/what-are-parameters-in-programming
+https://www.quora.com/What-is-parameter
+https://www.collinsdictionary.com/dictionary/english/parameter
+
 Parametric Functions
 Parametric Functions in Design
 Parametric Functions in Art 
