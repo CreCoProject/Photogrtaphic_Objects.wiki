@@ -160,8 +160,20 @@ https://www.dopinger.com/blog/what-are-parameters-in-programming
 https://www.quora.com/What-is-parameter
 https://www.collinsdictionary.com/dictionary/english/parameter
 
-Parametric Functions
-Parametric Functions in Design
-Parametric Functions in Art 
+## Parametric Functions
+https://en.wikipedia.org/wiki/Parametric_equation
+https://reference.wolfram.com/language/howto/PlotParametricFunctions.html
+https://www.britannica.com/science/parametric-equation
+https://www.youtube.com/watch?v=HmRkwCPcZuI
+https://www.youtube.com/watch?v=97pe-QlSGqA
+
+## Parametric Functions in Design
+https://en.wikipedia.org/wiki/Parametric_design
+https://transcendinfra.com/parametric-design/
+https://www.re-thinkingthefuture.com/architectural-styles/a7899-the-elements-of-parametric-design/
+https://www.patrikschumacher.com/Texts/Design%20Parameters%20to%20Parametric%20Design.html
+https://robazzo.com/journal/what-is-parametric-design
+
+## Parametric Functions in Art 
 there was on thing missed. The Curves are pure Black Lines. So I
 add Colored Areas under the Bezier Curves
