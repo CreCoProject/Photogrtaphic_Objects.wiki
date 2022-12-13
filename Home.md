@@ -82,9 +82,27 @@ https://theartofeducation.edu/flex/lesson-plans/textured-canvas-painting/
 https://www.newyorkfamily.com/blank-canvas-of-childs-mind-arts-education/
 https://www.youtube.com/watch?v=aGpHCMiXnDU
 
-Bezier Curves
-Bezier Curves in CAD
-Bezier in Art
+## Bezier Curves
+https://en.wikipedia.org/wiki/B%C3%A9zier_curve
+https://pomax.github.io/bezierinfo/
+https://de.maplesoft.com/support/help/maple/view.aspx?path=MathApps/BezierCurves
+https://cubic-bezier.com/
+https://www.youtube.com/watch?v=aVwxzDHniEw
+
+## Bezier Curves in CAD
+https://www.bricsys.com/blog/the-bezier-curve-how-car-design-influenced-cad
+http://www.koreascience.or.kr/article/JAKO199421167805875.pdf
+https://wiki.freecadweb.org/Draft_BezCurve
+https://forums.autodesk.com/t5/autocad-forum/which-type-of-curve-is-spline/td-p/9937993
+https://www.tutorialspoint.com/computer_graphics/computer_graphics_curves.htm
+
+## Bezier in Art
+https://tips.clip-studio.com/en-us/articles/5652
+https://www.amimetic.co.uk/art/bezier/
+https://blogs.ams.org/blogonmathblogs/2013/07/18/218/
+https://celloexpressions.com/geometry/bezier-curves-splines/
+https://www.youtube.com/watch?v=OF0PDXQZU1M
+
 Bezier in Processing
 HSB Farb-Modell
 2D Grid Plotting
