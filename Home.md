@@ -19,12 +19,6 @@ Just I see that Bezier Curves can be more interesting. But for my love
 there was on thing missed. The Curves are pure Black Lines. So I add 
 Colored Areas under the Bezier Curves
 
-Parameters
-Parametric Functions
-Parametric Functions in Design
-Parametric Functions in Art 
-there was on thing missed. The Curves are pure Black Lines. So I
-add Colored Areas under the Bezier Curves
 [[Photographic Objects Sinusoidal Canvas .pde ]]
 Then I found that Colored Spaces are a Interesting Thing. So I wrote my
 first Program which colorize a Canvas by Calculating a 2 D Grid of
